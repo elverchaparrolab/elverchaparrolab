@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 270" width="960" height="270" role="img" aria-label="Elver Chaparro Cardozo · Investigación cualitativa, estudios visuales e IA crítica">
+  <rect width="960" height="270" rx="12" fill="#F4F2ED"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#992B25"/>
+  <rect x="0.5" y="0.5" width="959" height="269" rx="12" fill="none" stroke="#D8D4CC"/>
+  <g transform="translate(56, 56)">
+    <path d="M38 10 A30 30 0 1 0 61 59" fill="none" stroke="#17181A" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M48 24 A17.5 17.5 0 1 0 30 56" fill="none" stroke="#55585F" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="40" cy="40" r="6" fill="#992B25"/>
+  </g>
+  <text x="150" y="76" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#992B25">ELVERCHAPARRO.COM · INVESTIGALAB.COM · ATLASICONOCLASH.ORG</text>
+  <text x="150" y="132" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="600" letter-spacing="-0.5" fill="#17181A">Elver Chaparro <tspan font-style="italic" font-weight="500">Cardozo</tspan></text>
+  <text x="150" y="168" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="500" fill="#2C2D30">Metodologías cualitativas · Estudios visuales · Investigación-creación · IA crítica</text>
+  <line x1="56" y1="196" x2="904" y2="196" stroke="#D8D4CC" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600">
+    <rect x="56" y="212" width="176" height="34" rx="17" fill="#1E1F22"/>
+    <text x="144" y="233" text-anchor="middle" fill="#F4F2ED">Atlas Iconoclash</text>
+    <rect x="246" y="212" width="212" height="34" rx="17" fill="#DCE8F4" stroke="#B9CDE0"/>
+    <text x="352" y="233" text-anchor="middle" fill="#1E1F22">Acompañamiento</text>
+    <rect x="472" y="212" width="194" height="34" rx="17" fill="#2E6B47"/>
+    <text x="569" y="233" text-anchor="middle" fill="#F4F2ED">Investiga Lab</text>
+    <rect x="680" y="212" width="224" height="34" rx="17" fill="#165A8A"/>
+    <text x="792" y="233" text-anchor="middle" fill="#F4F2ED">Ruta de investigación IA</text>
+  </g>
+</svg>
