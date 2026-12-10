@@ -25,7 +25,7 @@ Docente e investigador en la **Universidad Nacional Abierta y a Distancia (UNAD)
 
 ### Laboratorios abiertos (Investiga Lab)
 
-- [**Ruta de investigación con IA**](https://investigium.github.io/ruta-investigacion-ia/) · Paso a paso con IA crítica: pregunta, matriz de coherencia, revisión sistemática (PRISMA) y cronograma.
+- [**Ruta de investigación+IA**](https://investigium.github.io/ruta-investigacion-ia/) · Paso a paso con IA crítica: pregunta, matriz de coherencia, revisión sistemática (PRISMA) y cronograma.
 - [**Libro de prompts y Matriz de coherencia**](https://investigium.github.io/libro-prompts-matriz/) · Alineación de problema, preguntas, objetivos, diseño e instrumentos.
 - [**Análisis fenomenológico (MOOC)**](https://elverchaparrolab.github.io/MOOC-analisis-fenomenologico/) · Lecturas, unidades de significado y temas vivenciales desde van Manen.
 - [**Teoría fundamentada**](https://elverchaparrolab.github.io/elver.chaparro-LAB/static/ruta-teoria-fundamentada/codificacion.html) · Codificación abierta, axial y selectiva, memorandos y comparación constante.
