@@ -36,5 +36,5 @@ Docente e investigador en la **Universidad Nacional Abierta y a Distancia (UNAD)
 
 ### Perfil académico y contacto
 
-- [Google Scholar](https://scholar.google.com/citations?hl=es&user=ZXOKubwAAAAJ) · [ORCID](https://orcid.org/0000-0001-8734-1534) · [ResearchGate](https://www.researchgate.net/profile/Elver-Chaparro-Cardozo)
-- [LinkedIn](https://www.linkedin.com/in/elverchaparro-26544a100/) · [Instagram](https://www.instagram.com/elvervisual.chaparro/) · [Correo](mailto:investigium.lab@gmail.com)
+- [Google Scholar](https://scholar.google.com/citations?user=ZXOKubwAAAAJ&hl=es) · [ORCID](https://orcid.org/0000-0001-8734-1534) · [ResearchGate](https://www.researchgate.net/profile/Elver-Chaparro-Cardozo)
+- [LinkedIn](https://www.linkedin.com/in/elver-chaparro-26544a100/) · [Instagram](https://www.instagram.com/elvervisual.chaparro/) · [Correo](mailto:investigium.lab@gmail.com)
